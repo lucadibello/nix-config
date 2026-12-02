@@ -29,7 +29,7 @@
 
       # note-taking and study
       "anki"
-      "notion"
+      # "notion"
       "obsidian"
       "zotero"
 
