@@ -14,6 +14,7 @@
       "ollama"
       "mole"
       "terminal-notifier"
+      "open-code-review"
     ];
 
     casks = [
