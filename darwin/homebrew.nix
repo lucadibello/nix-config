@@ -51,6 +51,7 @@
       # ai
       "antigravity-cli"
       "claude-code"
+      "claude"
 
       # browsers
       "zen"
